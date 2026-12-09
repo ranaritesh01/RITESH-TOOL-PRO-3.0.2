@@ -285,12 +285,12 @@ Always maintain a backup before performing advanced system operations.
 
 Project Name : RITESH TOOL PRO
 Version      : 3.0
-Developer    : RITESH Patel
+Developer    : RITESH RANA
 Platform     : Windows 10 / Windows 11
 Technology   : PowerShell + WPF + winget
 
 --------------------------------------------------------------------------------
-                   DEVELOPED WITH ❤️ BY RITESH PATEL
+                   DEVELOPED WITH ❤️ BY RITESH RANA
 --------------------------------------------------------------------------------
 
               RITESH TOOL PRO V3.0
