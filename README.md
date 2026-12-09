@@ -33,7 +33,7 @@ Permissions:
 Download the latest version from the official GitHub Releases page.
 
 GitHub Releases:
-  https://github.com/ranaritesh01/RITESH-TOOL-PRO-3.0.2
+  https://github.com/ranaritesh01/RITESH-TOOL-PRO-3.0.2.git
 
 You can download the EXE or ZIP package, depending on the available release.
 
