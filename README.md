@@ -248,7 +248,7 @@ SOLUTION:
 Found a bug or have a suggestion?
 Your feedback is welcome!
 GitHub Issues:
-  https://github.com/RITESHrichmins/RITESH-TOOL-PRO/issues
+  https://github.com/ranaritesh01/RITESH-TOOL-PRO-3.0.2/issues/
 
 When reporting a problem, please include:
 
